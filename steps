@@ -1,0 +1,28 @@
+WRT300N 1
+ PC 2
+Laptop 2
+
+Step2- Open Pc-off the switch remove the box and add WMP300N and on the
+switch same for all pc and laptop
+
+Step3- Open Pc0 -&gt;config in that Wireless0 copy the MAC and paste that in
+notepad and add colon
+
+Step4- Copy that mac address from the notepad go the cisco
+roter&gt;GUI&gt;Wireless&gt;Wireless MAC Filter
+Select these option- 1) Enabled
+
+2) Permit PC’s listed below to access network
+Paste that MaC address same way do for all the pc and laptop and add the MAC
+address.
+
+For Laptop- Laptop&gt;Config &gt;Wireless copy the MAC Address paste that in
+notepad remove the dot and separate them with the colon .
+
+Step5- Added all PC and Laptop Mac address then click on save the settings.
+
+Step6- Add the packets and check the connection.
+
+Click on the router-&gt;prevent PC-&gt;save settings.
+
+Simulation from PC0 to PC1
